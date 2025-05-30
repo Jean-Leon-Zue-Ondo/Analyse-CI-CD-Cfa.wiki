@@ -3,7 +3,7 @@
 
 ---
 
-## 1. 🎯 Objectif du projet
+## 1. Objectif du projet
 
 Mettre en place un tableau de bord Power BI basé sur les données CI/CD extraites de GitLab afin de :
 - Suivre la performance des pipelines (réussite, durée, erreurs)
@@ -13,7 +13,7 @@ Mettre en place un tableau de bord Power BI basé sur les données CI/CD extrait
 
 ---
 
-## 2. 🧩 Périmètre
+## 2. Périmètre
 
 ### Inclus :
 - Analyse des données issues des pipelines GitLab (via API ou export)
@@ -29,7 +29,7 @@ Mettre en place un tableau de bord Power BI basé sur les données CI/CD extrait
 
 ---
 
-## 3. 🧪 Sources de données
+## 3. Sources de données
 
 | Source     | Description                            | Format             |
 |------------|----------------------------------------|--------------------|
@@ -38,7 +38,7 @@ Mettre en place un tableau de bord Power BI basé sur les données CI/CD extrait
 
 ---
 
-## 4. 📊 Indicateurs clés (KPI)
+## 4. Indicateurs clés (KPI)
 
 | KPI                            | Objectif                          |
 |--------------------------------|-----------------------------------|
@@ -50,7 +50,7 @@ Mettre en place un tableau de bord Power BI basé sur les données CI/CD extrait
 
 ---
 
-## 5. 🛠️ Technologies utilisées
+## 5. Technologies utilisées
 
 | Outil         | Usage                           |
 |---------------|----------------------------------|
@@ -62,31 +62,20 @@ Mettre en place un tableau de bord Power BI basé sur les données CI/CD extrait
 
 ---
 
-## 6. 🗓️ Planning prévisionnel
+## 6. Planning prévisionnel
 
 | Phase                  | Durée estimée |
 |------------------------|---------------|
-| Cadrage et objectifs   | 1 jour        |
-| Extraction des données | 2 jours       |
-| Structuration CSV      | 1 jour        |
-| Dashboard Power BI     | 3 jours       |
-| Analyse et rapport     | 2 jours       |
-| Automatisation (optionnel) | 3 jours       |
+| Cadrage et objectifs   | 3 jours        |
+| Extraction des données | 5 jours       |
+| Structuration CSV      | 5 jours        |
+| Dashboard Power BI     | 10 jours       |
+| Analyse et rapport     | 5 jours       |
+| Automatisation (optionnel) | 10 jours       |
 
 ---
 
-## 7. 👥 Acteurs du projet
-
-| Rôle               | Nom / Fonction              |
-|--------------------|-----------------------------|
-| Chef de projet     | [Ton nom]                   |
-| Data analyst       | [Ton nom]                   |
-| Développeurs       | Equipe GitLab concernée     |
-| Partie prenante    | Direction technique / IT    |
-
----
-
-## 8. 📁 Livrables attendus
+## 8. Livrables attendus
 
 - Fichier `.csv` des données CI/CD structurées
 - Tableau de bord Power BI (.pbix)
@@ -97,7 +86,7 @@ Mettre en place un tableau de bord Power BI basé sur les données CI/CD extrait
 
 ---
 
-## 9. 🔄 Suivi du projet
+## 9. Suivi du projet
 
 Le projet sera suivi via **GitHub Projects** (tableau Kanban) avec :
 - Des issues catégorisées (`data`, `dashboard`, `insight`, `automatisation`, `documentation`)
@@ -106,7 +95,7 @@ Le projet sera suivi via **GitHub Projects** (tableau Kanban) avec :
 
 ---
 
-## 10. 📌 Notes complémentaires
+## 10.  Notes complémentaires
 
 - L’analyse repose sur un jeu de données simulé dans un premier temps
 - L’automatisation via l’API GitLab sera priorisée si le modèle manuel est validé
